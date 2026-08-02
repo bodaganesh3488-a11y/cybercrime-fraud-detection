@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f6f9;
+            margin:0;
+        }
+
+        .header{
+            background:#198754;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        .container{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+            padding:30px;
+        }
+
+        .card{
+            width:260px;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,.2);
+            text-align:center;
+        }
+
+        .card h3{
+            color:#198754;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:10px 20px;
+            background:#198754;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .btn:hover{
+            background:#146c43;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Cybercrime & Online Fraud Detection</h1>
+    <h2>Welcome User</h2>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>💳 Predict Fraud</h3>
+        <p>Check whether a transaction is fraudulent.</p>
+        <a href="/predict" class="btn">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>💬 Message Detection</h3>
+        <p>Detect spam or fraud messages.</p>
+        <a href="/message" class="btn">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>📜 Prediction History</h3>
+        <p>View your previous predictions.</p>
+        <a href="#" class="btn">Coming Soon</a>
+    </div>
+
+    <div class="card">
+        <h3>🚪 Logout</h3>
+        <p>Sign out securely.</p>
+        <a href="/logout" class="btn">Logout</a>
+    </div>
+
+</div>
+
+</body>
+</html>

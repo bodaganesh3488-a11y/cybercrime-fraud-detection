@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f6f9;
+            margin:0;
+        }
+
+        .header{
+            background:#0d6efd;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        .container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:30px;
+        }
+
+        .card{
+            width:250px;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        .card h3{
+            color:#0d6efd;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:10px 20px;
+            background:#0d6efd;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .btn:hover{
+            background:#084298;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Cybercrime & Online Fraud Detection</h1>
+    <h2>Admin Dashboard</h2>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>👥 View Users</h3>
+        <p>Manage registered users.</p>
+        <a href="/view_users" class="btn">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>📂 Upload Dataset</h3>
+        <p>Upload fraud detection dataset.</p>
+        <a href="/upload" class="btn">Upload</a>
+    </div>
+
+    <div class="card">
+        <h3>🤖 Train Model</h3>
+        <p>Train the machine learning model.</p>
+        <a href="/train" class="btn">Train</a>
+    </div>
+
+    <div class="card">
+        <h3>🚪 Logout</h3>
+        <p>Exit the application.</p>
+        <a href="/logout" class="btn">Logout</a>
+    </div>
+
+</div>
+
+</body>
+</html>
