@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Message Fraud Detection</title>
+</head>
+<body>
+
+<h2>Message Fraud Detection</h2>
+
+<form method="POST">
+    <textarea name="message" rows="6" cols="60"
+    placeholder="Type or paste a message here"></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Check Message">
+</form>
+
+{% if result %}
+<h3>{{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
